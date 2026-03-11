@@ -1,0 +1,39 @@
+.centertable{
+ margin-left: auto;
+ margin-right: auto;
+}
+
+body{
+    background-color: #ec9898
+}
+
+h3{
+    text-align-last: center;
+}
+
+h1{
+    text-align-last: center;
+}
+
+h4{
+    text-align-last: center;
+}
+
+table{
+    border: 4px solid #952626
+    
+}
+
+td{
+    border: 2px solid red
+}
+
+.directions1{
+    background-color: #952626
+}
+
+#para1{
+    color:#ffffff
+}
+
+

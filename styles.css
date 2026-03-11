@@ -1,0 +1,40 @@
+ body{
+    background-color: burlywood
+}
+        
+h1{
+   text-align-last: center;
+    color:#6d3c00
+                
+}
+        
+h4{
+    text-align-last: center;
+}
+
+img{
+    display:block;
+    margin: auto;
+}
+      
+#para1{
+    background-color: orange
+}
+
+
+.title {
+    color: green;
+}
+
+table {
+    border: 4px solid #31210c
+}
+
+td{
+    border: 2px solid #ce6d08
+}
+
+.tablecenter{
+ margin-left: auto;
+ margin-right: auto;
+}

@@ -1,0 +1,40 @@
+.title {
+    color: green;
+}
+
+table {
+    border: 4px solid #441edb
+}
+
+td{
+    border: 2px solid #ab1acc
+}
+
+      body{
+          background-color:#8f81da
+      }
+      
+      h1{
+        text-align-last: center;
+        color:#4f2774  
+      }
+      
+      h4{
+          text-align-last:center;
+      }
+      
+      #para1{
+          background-color: #4f2774;
+          color:white;
+      }
+
+img{
+    display:block;
+        margin: auto;
+}
+
+.center{
+    margin-left: auto;
+ margin-right: auto;
+}
+      
